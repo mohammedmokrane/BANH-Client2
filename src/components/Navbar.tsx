@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, UtensilsCrossed } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Navbar = () => {
@@ -31,6 +31,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#hero" className="flex items-center gap-2">
+          <UtensilsCrossed className="h-8 w-8 text-primary" />
           <span className="text-2xl md:text-3xl font-serif font-bold gold-text-gradient">
             BANH KHAMKHOUN
           </span>
